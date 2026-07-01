@@ -4,7 +4,7 @@
   "description": "mediasoup worker dev tools",
   "devDependencies": {
     "clang-tools-prebuilt": "^0.1.4",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-clang-format": "^1.0.27"
   }
 }
